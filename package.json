@@ -1,0 +1,17 @@
+{
+  "name": "guia-completo-phd-2028",
+  "version": "2.0.0",
+  "description": "Guia Completo para Phd 2028 — App Android (PWA + Capacitor 6)",
+  "scripts": {
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

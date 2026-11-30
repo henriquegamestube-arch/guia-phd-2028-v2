@@ -1,0 +1,39 @@
+================================================================
+  GUIA COMPLETO PARA PHD 2028 (v2) — INSTALAÇÃO NO ANDROID
+================================================================
+
+Este pacote contém 100% da base relacional auditada:
+- 50 Estados dos EUA (24 indicadores cada, incl. BLS OEWS Maio/2025)
+- 259 Cidades Universitárias (24 indicadores cada, aluguéis 1Q/2Q/3Q)
+- 319 Universidades únicas (321 campi com banner visual próprio)
+- 1.075 Programas de PhD 100% Financiados (40 colunas completas)
+- Central de Fee Waivers (48 gratuitos + 86 janelas + gerador de e-mail)
+- Aba TOEFL iBT 2026 (formato atual ETS, comparativo e dicas diárias)
+- Simulador Financeiro 1 vs. 2 Bolsas + Glossário + Tema Claro/Escuro
+
+----------------------------------------------------------------
+OPÇÃO 1: INSTALAÇÃO RÁPIDA NO ANDROID (PWA — SEM PROGRAMAR)
+----------------------------------------------------------------
+1. Descompacte este arquivo ZIP.
+2. Publique gratuitamente a pasta "www/" no Netlify Drop
+   (https://app.netlify.com/drop) ou GitHub Pages.
+3. Abra o link gerado no Google Chrome do seu celular Android.
+4. Toque no menu (⋮) -> "Adicionar à tela inicial" -> "Instalar".
+5. O app "Guia Completo para Phd 2028" aparecerá na sua tela
+   inicial com ícone próprio, tela cheia e funcionamento 100% offline.
+
+----------------------------------------------------------------
+OPÇÃO 2: GERAR ARQUIVO .APK NATIVO (CAPACITOR 6 + ANDROID STUDIO)
+----------------------------------------------------------------
+Pré-requisitos: Node.js 18+ e Android Studio instalados.
+
+1. Abra o terminal na pasta descompactada (onde está package.json).
+2. Execute:
+      npm install
+      npx cap add android
+      npx cap sync android
+      npx cap open android
+3. No Android Studio, aguarde o Gradle sincronizar e clique em:
+      Build -> Build Bundle(s) / APK(s) -> Build APK(s)
+4. Copie o arquivo .apk gerado para o seu Android e instale.
+================================================================

@@ -1,0 +1,9 @@
+{
+  "appId": "com.phd2028.guia",
+  "appName": "Guia Completo para Phd 2028",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#070E1C"
+  }
+}
